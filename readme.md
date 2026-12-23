@@ -1,6 +1,9 @@
 Nette Component Model
 =====================
 
+> [!WARNING]
+> Version 3.1 has reached its end of support. Please upgrade to the [latest version](https://github.com/nette/component-model).
+
 [![Downloads this Month](https://img.shields.io/packagist/dm/nette/component-model.svg)](https://packagist.org/packages/nette/component-model)
 [![Tests](https://github.com/nette/component-model/actions/workflows/tests.yml/badge.svg?branch=v3.1)](https://github.com/nette/component-model/actions)
 [![Coverage Status](https://coveralls.io/repos/github/nette/component-model/badge.svg?branch=v3.1)](https://coveralls.io/github/nette/component-model?branch=v3.1)
