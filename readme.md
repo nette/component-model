@@ -1,6 +1,9 @@
 Nette Component Model
 =====================
 
+> [!WARNING]
+> Version 2.4 has reached its end of support. Please upgrade to the [latest version](https://github.com/nette/component-model).
+
 [![Downloads this Month](https://img.shields.io/packagist/dm/nette/component-model.svg)](https://packagist.org/packages/nette/component-model)
 [![Build Status](https://travis-ci.org/nette/component-model.svg?branch=master)](https://travis-ci.org/nette/component-model)
 [![Coverage Status](https://coveralls.io/repos/github/nette/component-model/badge.svg?branch=master)](https://coveralls.io/github/nette/component-model?branch=master)
